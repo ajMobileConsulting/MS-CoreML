@@ -240,3 +240,8 @@ viewModel.analyzeText("I love this app!")
 
 ## Short Wrap-Up
 built a small ML app with two local SPM packages. The first package loads MobileNetV2 and predicts top-K labels for an image (handle pixel buffers). The second package does sentiment with a Core ML model and falls back to NLTagger if the model is missing. Both run async with clean cancellation, so the UI stays smooth. added custom errors for bad inputs and unit tests for loading, size changes, cancellation, and performance. Bonus—an ImageIO converter for HEIC/WebP.
+
+## Docs
+
+- [Overview](docs/OVERVIEW.md) - what it is and its status
+- [Roadmap](docs/ROADMAP.md) - no active work
